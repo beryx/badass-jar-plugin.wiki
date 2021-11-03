@@ -11,4 +11,4 @@ Supernaut.FX release builds are made with JDK 17 and the project has been orient
 
 So the right approach for this project was to put `module-info.java` in `src/main/java` and have the default JDK be JDK 9.
 
-See the [build.gradle](https://github.com/SupernautApp/SupernautFX/blob/c5060964b4ba3661ad0f12a09f6063c7067f944c/modules/app.supernaut/build.gradle) for the `app.supernaut` base module. (currently using `badass-jar-plugin` 2.0.0-rc3)
+See the [build.gradle](https://github.com/SupernautApp/SupernautFX/blob/c5060964b4ba3661ad0f12a09f6063c7067f944c/modules/app.supernaut/build.gradle) for the `app.supernaut` base module. (currently using `badass-jar-plugin` 2.0.0-rc5)
